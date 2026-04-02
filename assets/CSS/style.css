@@ -1,0 +1,195 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Raleway', sans-serif;
+    background-color: #e5e5e5;
+    font-size: 1rem;
+}
+
+h1, h2, h3 {
+    font-family: 'Lato', sans-serif;
+}
+
+/* CONTAINER — largeur fixe + centré */
+.container {
+    width: 1160px;
+    margin: 1.25rem auto;
+    background-color: #ffffff;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    align-items: center;
+    background-color: #17abb3;
+    color: #ffffff;
+    padding: 2rem;
+}
+
+.photo img {
+    width: 8.75rem;
+    height: 8.75rem;
+    border-radius: 50%;
+    border: 0.3125rem solid #ffffff;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+    cursor: zoom-in; /* Effet n°2 */
+}
+
+.photo img:hover {
+    transform: scale(1.05); /* Effet n°2 */
+}
+
+/* INFO */
+.info {
+    margin-left: 1.875rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.info h1 {
+    font-size: 2.5rem;
+}
+
+.info h2 {
+    font-size: 1.25rem;
+    font-weight: normal;
+    margin-bottom: 1rem;
+}
+
+.contact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.625rem 1.875rem;
+    font-size: 0.875rem;
+}
+
+.contact a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* MAIN */
+.main {
+    display: flex;
+}
+
+.sidebar {
+    width: 30%;
+    background-color: #f5f5f5;
+    padding: 1.5rem;
+}
+
+.sidebar h3 {
+    color: #17abb3;
+    margin-bottom: 0.625rem;
+    border-bottom: 0.0625rem solid #ddd;
+    padding-bottom: 0.3125rem;
+}
+
+.sidebar section {
+    margin-bottom: 1.5rem;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin-bottom: 0.3125rem;
+}
+
+.sidebar ul li::before {
+    content: "■";
+    color: #17abb3;
+    margin-right: 0.5rem;
+    font-size: 0.625rem;
+}
+
+.skill,
+.language {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.3125rem;
+}
+
+/* CONTENT */
+.content {
+    width: 70%;
+    padding: 1.5rem;
+}
+
+.content h3 {
+    color: #17abb3;
+    margin-bottom: 1rem;
+    border-bottom: 0.0625rem solid #ccc;
+    padding-bottom: 0.3125rem;
+}
+
+.content section {
+    margin-bottom: 1.875rem;
+}
+
+/* Profil : indentation + justification */
+.content section p {
+    text-indent: 2rem;
+    text-align: justify;
+}
+
+/* Effet n°1 : survol des items */
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1.25rem;
+    padding: 0.75rem;
+    border-left: 0.25rem solid transparent;
+    transition: 0.3s ease;
+}
+
+.item:hover {
+    background-color: #e0f7f8;
+    border-left: 0.25rem solid #17abb3;
+}
+
+.item span {
+    color: #17abb3;
+    font-size: 0.875rem;
+    white-space: nowrap;
+}
+
+.item small {
+    color: #666666;
+    display: block;
+    margin-top: 0.1875rem;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #17abb3;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.25rem;
+    font-size: 0.75rem;
+}
+
+.footer a {
+    color: #ffffff;
+    margin: 0 0.5rem;
+    text-decoration: none;
+}
+
+/* Effet n°3 : opacité sur les icônes */
+.footer a i {
+    transition: opacity 0.3s ease;
+}
+
+.footer a i:hover {
+    opacity: 0.6;
+}
